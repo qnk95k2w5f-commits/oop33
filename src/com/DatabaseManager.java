@@ -111,6 +111,7 @@ public class DatabaseManager {
 
     // CREATE - Добавить зрителя
     public void addViewer(Viewer viewer) {
+
         String sql = "INSERT INTO Viewer (first_name, last_name, email, phone) VALUES (?, ?, ?, ?)";
 
         try (Connection conn = connect();
